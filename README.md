@@ -44,7 +44,7 @@ A platform that teaches English to Arabic speakers through leveled stories (A1�
 ---
 
 ### 🎓 From Here Learn — من هنا للتعلّم
-A lightweight, Canvas-style learning management system for trainers and their students.
+A lightweight learning management system for trainers and their students.
 
 - Arabic / English interface with full **RTL** support
 - **Telegram login** and Telegram notifications
